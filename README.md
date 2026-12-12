@@ -5,7 +5,7 @@ Aplicación web hecha con **React** que consume la API pública [JSONPlaceholder
 Proyecto final del Bootcamp **Desarrollador Web Front-End 2** de Kodigo.
 
 - **Demo en producción:** _pendiente_
-- **Repositorio:** _pendiente_
+- **Repositorio:** https://github.com/OliverZunigaCimberton/kodigo-posts
 
 ## Vistas
 
