@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import * as api from '../api/jsonplaceholder'
+import { withSpanishContent } from '../data/postContent'
 import { PostsContext } from './PostsContext'
 
 export default function PostsProvider({ children }) {
@@ -16,7 +17,7 @@ export default function PostsProvider({ children }) {
     api
       .getPosts()
       .then((data) => {
-        if (!ignore) setPosts(data)
+        if (!ignore) setPosts(data.map(withSpanishContent))
       })
       .catch((err) => {
         if (!ignore) setError(err)

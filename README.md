@@ -27,6 +27,8 @@ Proyecto final del Bootcamp **Desarrollador Web Front-End 2** de Kodigo.
 - Estado compartido con Context API: lo que se crea o edita se ve igual en todas las vistas.
 - Diseño responsive y accesible (navegación con teclado, `<dialog>` nativo, etiquetas en los formularios).
 
+> **Textos en español:** JSONPlaceholder devuelve los títulos y contenidos de las publicaciones en latín de relleno (*lorem ipsum*). Para que la demo se lea con sentido, la app muestra cada publicación de la API con un texto en español según su `id` (archivo `src/data/postContent.js`); cada usuario tiene un tema: programación, cocina, viajes, productividad, salud, finanzas, fotografía, lectura, jardinería y música. El `id` y el autor de cada publicación siguen viniendo de `GET /posts`, y lo que se crea o edita se envía tal cual a la API.
+
 > **Nota:** JSONPlaceholder es una API de prueba: responde como si guardara los cambios, pero no los guarda. Al recargar la página los datos vuelven a su estado original. Además, siempre devuelve el id 101 al crear; la app asigna ids propios para no repetirlos.
 
 ## Tecnologías
@@ -44,6 +46,7 @@ Proyecto final del Bootcamp **Desarrollador Web Front-End 2** de Kodigo.
 src/
 ├── api/          # Llamadas a JSONPlaceholder con axios
 ├── components/   # Componentes reutilizables (tarjetas, formulario, modal, paginación...)
+├── data/       # Textos en español para las publicaciones de la API
 ├── context/      # Contextos y providers de usuarios, publicaciones y notificaciones
 ├── hooks/        # Hooks para consumir cada contexto
 ├── pages/        # Vistas: Inicio, Usuarios, Publicaciones, Detalle y 404
